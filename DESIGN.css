@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#00012c;
+    font-family: sans-serif;
+}
+
+h1{ 
+    background-color: #aadfff;
+    color: #20374d;
+    height: 5rem;
+    line-height: 5rem;
+    font-size: 2.5rem;
+}
+
+/* Choices */
+.choice {
+    height:190px;
+    width: 150px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover{
+    cursor: pointer;
+    background-color:#d4d4d4;
+    box-shadow: 0 0 10px white;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius:50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-size: 2.5rem;
+    margin: 3rem 0;
+    gap: 6rem;
+    color: #ffeaff;
+    text-shadow:0 0 15px #ffc72b;
+}
+
+#userscore, #compscore {
+    font-size: 3rem;
+}
+
+/* Message */
+.messagecontainer {
+    background-color: #eaeaff91;
+    color: #030218;
+    height: 4.5rem;
+    font-size: 2rem;
+    margin: 2rem;
+    border-radius: 20px;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 0 0 10px #ffe795;
+}
+
+/* Reset Button */
+#resetBtn {
+    width: 150px;
+    height: 45px;
+    background-color: #aadfff;
+    border: none;
+    font-size: 1.3rem;
+    border-radius: 12px;
+    color: #20374d;
+    margin-bottom: 3rem;
+    box-shadow: 0 0 10px #aadfff;
+}
+
+#resetBtn:hover {
+    cursor: pointer;
+    background-color: #ffffff;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 600px) {
+    h1{
+        font-size: 1.8rem;
+        height: 4rem;
+        line-height: 4rem;
+    }
+
+    .choices {
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .choice, img{
+        height: 110px;
+        width: 110px;
+    }
+
+    .scoreboard {
+        gap: 3rem;
+        font-size: 1.8rem;
+    }
+
+    #userscore, #compscore{
+        font-size: 2rem;
+    }
+
+    .messagecontainer{
+        font-size: 1.5rem;
+        height: 3.5rem;
+    }
+
+    #resetBtn{
+        width: 130px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* Blink animation for computer choice */
+.blink {
+    animation: blinkEffect 0.6s ease-in-out 2;
+}
+
+@keyframes blinkEffect {
+    0% { box-shadow: 0 0 25px yellow; transform: scale(1.1); }
+    50% { box-shadow: 0 0 5px yellow; transform: scale(1); }
+    100% { box-shadow: 0 0 25px yellow; transform: scale(1.1); }
+}
